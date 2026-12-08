@@ -83,3 +83,7 @@ This mode has had little testing on hardware. Keep the cable route available unt
 ## Dose report
 
 With a serial monitor open at 115200 baud, every dose ends with a block between `=== DOSE REPORT ===` and `=== END ===`: target and counted weight, time spent turning and weighing, bursts, pockets turned and grams per pocket, rescues, knocks on the scale, and what was learned. Type `?` while idle for the current status.
+
+## License
+
+[PolyForm Noncommercial 1.0.0](LICENSE): free for personal, non-commercial use. Selling this firmware, or devices or kits that run it, is not allowed. See the [License section](../README.md#license) of the main README.

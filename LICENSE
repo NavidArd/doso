@@ -1,0 +1,41 @@
+Doso - Copyright (c) 2026 Navid (https://github.com/NavidArd)
+
+Doso is free for personal, non-commercial use. You may build it, use it,
+change it and share your changes, but you may not sell it or use it for any
+commercial purpose without written permission from the author.
+
+Different parts of this repository are under two licenses:
+
+  Firmware (firmware/)
+    PolyForm Noncommercial License 1.0.0
+    SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+    Full text: firmware/LICENSE and LICENSES/PolyForm-Noncommercial-1.0.0.txt
+    Required Notice: Copyright (c) 2026 Navid (https://github.com/NavidArd)
+
+  Everything else: CAD files (cad/), print files (print/), documentation
+  and images (docs/, README.md)
+    Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+    SPDX-License-Identifier: CC-BY-NC-SA-4.0
+    Full text: LICENSES/CC-BY-NC-SA-4.0.txt
+    Online: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+The file REUSE.toml maps every path in this repository to its license.
+
+What this means in plain words:
+
+  Allowed: building Doso for yourself, printing parts for yourself or a
+  friend at no charge, modifying the design or firmware, and sharing your
+  changes under the same terms with credit to the original project.
+
+  Not allowed: selling Doso units, kits, printed parts, boards or firmware,
+  selling a modified version, or using any of it in a commercial product or
+  service.
+
+This summary is for convenience only. The license texts are what apply.
+
+Trademarks: the name "Doso" and the Doso logo are not covered by either
+license. You may say your build is "based on Doso", but you may not name or
+brand your own product or listing "Doso".
+
+Commercial use: if you want to sell something based on Doso, contact the
+author through https://github.com/NavidArd.

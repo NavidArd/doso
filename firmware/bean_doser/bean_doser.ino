@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 Navid (https://github.com/NavidArd)
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Free for personal, non-commercial use. Selling this firmware or devices running it is not allowed. See firmware/LICENSE.
+
 /*
   Bean Doser firmware 0.20  -  ESP32-C3 SuperMini, 0.96" SSD1306 or 1.3" SH1106 OLED, EC11 push-knob,
   HX711 + 1 kg load cell, TMC2209 (STEP/DIR/EN), pancake NEMA 17 on a 12-pocket disc.

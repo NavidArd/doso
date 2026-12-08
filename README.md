@@ -4,6 +4,12 @@
 
 # Doso
 
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/use-personal%20%26%20non--commercial-orange" alt="Personal and non-commercial use only"></a>
+  <a href="LICENSES/CC-BY-NC-SA-4.0.txt"><img src="https://img.shields.io/badge/hardware%20%26%20docs-CC%20BY--NC--SA%204.0-lightgrey" alt="Hardware and docs: CC BY-NC-SA 4.0"></a>
+  <a href="firmware/LICENSE"><img src="https://img.shields.io/badge/firmware-PolyForm%20Noncommercial%201.0.0-lightgrey" alt="Firmware: PolyForm Noncommercial 1.0.0"></a>
+</p>
+
 **A 3D-printed coffee bean doser that weighs every dose.** Fill the hopper, turn the knob to 18 g, press. Doso counts beans out one pocket at a time, weighs what has left the hopper, and stops when the dose is there.
 
 It runs on a battery, fits on a kitchen counter, and is built from nine printed parts and about ten off-the-shelf electronics modules.
@@ -68,3 +74,18 @@ Doso is the first build on the **Coffee Loop** YouTube channel: DIY builds you c
 <p>
   <img src="docs/img/coffee-loop.jpg" alt="Coffee Loop" width="260">
 </p>
+
+## License
+
+Doso is free for **personal, non-commercial use**. Build one, change it, print parts for a friend, and share your changes with credit to this project. **Selling it is not allowed**: no units, kits, printed parts, boards or firmware, modified or not, and no use in a commercial product or service.
+
+| Part | License |
+| --- | --- |
+| Firmware ([`firmware/`](firmware)) | [PolyForm Noncommercial 1.0.0](firmware/LICENSE) |
+| CAD, print files, docs and images | [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt) |
+
+The name **Doso** and the Doso logo are not covered by either license. Call your build "based on Doso", but do not name or brand your own product or listing "Doso". [`LICENSE`](LICENSE) has the details and [`REUSE.toml`](REUSE.toml) maps every file to its license.
+
+Want to sell something based on Doso? [Get in touch](https://github.com/NavidArd) first.
+
+© 2026 Navid
