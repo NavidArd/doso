@@ -10,11 +10,14 @@ Thanks for helping make Doso better. Issues, ideas, print reports and pull reque
 - **Firmware:** keep it building for the ESP32-C3 (`pio run` in `firmware/`) and describe how you tested it on hardware.
 - **New files** should start with these two lines (as a comment in code, or in the file header where possible):
 
+  <!-- REUSE-IgnoreStart -->
   ```
   SPDX-FileCopyrightText: <year> <your name>
-  SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0   (firmware)
-  SPDX-License-Identifier: CC-BY-NC-SA-4.0                (CAD, print files, docs)
+  SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
   ```
+
+  for firmware, or `CC-BY-NC-SA-4.0` as the identifier for CAD, print files and docs.
+  <!-- REUSE-IgnoreEnd -->
 
 ## License of your contribution
 
