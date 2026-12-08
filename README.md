@@ -86,6 +86,6 @@ Doso is free for **personal, non-commercial use**. Build one, change it, print p
 
 The name **Doso** and the Doso logo are not covered by either license. Call your build "based on Doso", but do not name or brand your own product or listing "Doso". [`LICENSE`](LICENSE) has the details and [`REUSE.toml`](REUSE.toml) maps every file to its license.
 
-Want to sell something based on Doso? [Get in touch](https://github.com/NavidArd) first.
+Want to sell something based on Doso? [Get in touch](https://github.com/NavidArd) first. Want to contribute? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 © 2026 Navid

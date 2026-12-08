@@ -12,7 +12,7 @@ SPDX-License-Identifier = "PolyForm-Noncommercial-1.0.0"
 
 # CAD, print files, documentation and images: CC BY-NC-SA 4.0
 [[annotations]]
-path = ["cad/**", "print/**", "docs/**", "README.md", "LICENSE", "REUSE.toml", ".gitignore"]
+path = ["cad/**", "print/**", "docs/**", "README.md", "CONTRIBUTING.md", "LICENSE", "REUSE.toml", ".gitignore"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Navid (https://github.com/NavidArd)"
 SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
