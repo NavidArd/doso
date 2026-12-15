@@ -10,6 +10,10 @@
   <a href="firmware/LICENSE"><img src="https://img.shields.io/badge/firmware-PolyForm%20Noncommercial%201.0.0-lightgrey" alt="Firmware: PolyForm Noncommercial 1.0.0"></a>
 </p>
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=0MSMV0SRoiM"><b>▶ Watch the build video on YouTube</b></a>
+</p>
+
 **A 3D-printed coffee bean doser that weighs every dose.** Fill the hopper, turn the knob to 18 g, press. Doso counts beans out one pocket at a time, weighs what has left the hopper, and stops when the dose is there.
 
 It runs on a battery, fits on a kitchen counter, and is built from nine printed parts and about ten off-the-shelf electronics modules.
@@ -71,9 +75,13 @@ Doso is a working prototype, built once.
 
 Doso is the first build on the **Coffee Loop** YouTube channel: DIY builds you can print and wire yourself.
 
+**[I Got Tired of Weighing Coffee, So I Built This](https://www.youtube.com/watch?v=0MSMV0SRoiM)**: the whole build in 14 minutes, from the first sketch to the first accurate dose.
+
 <p>
-  <img src="docs/img/coffee-loop.jpg" alt="Coffee Loop" width="260">
+  <a href="https://www.youtube.com/watch?v=0MSMV0SRoiM"><img src="docs/img/coffee-loop.jpg" alt="Watch the Doso build video on the Coffee Loop channel" width="260"></a>
 </p>
+
+More builds on the [Coffee Loop channel](https://www.youtube.com/channel/UCS1kTFpaqIJRF7ua2t98Aow).
 
 ## License
 
